@@ -39,6 +39,35 @@ python3 -m http.server 8765
 Photo processing scripts live in `_work/` with their own venv (`_work/.venv`,
 Pillow 12.3). Re-run any of them from inside `_work/`.
 
+## Deployed (preview only)
+
+**https://simonfinnegan-cpu.github.io/ashtons-exteriors/**
+
+Repo: `simonfinnegan-cpu/ashtons-exteriors`, public, GitHub Pages off `main` at root.
+Push to `main` and Pages rebuilds in a minute or two — no build step, it's static files.
+
+**This is a preview, not a launch.** It carries `noindex,nofollow` and a `robots.txt`
+that disallows everything, because the phone number is fake and the form goes nowhere.
+Do not hand this URL to anyone who might link to it publicly until the launch checklist
+below is done.
+
+`_work/` is deliberately **not** in the repo — it holds the original phone photos, and
+the repo is public. The shipped hero crop cuts an open garage and bins out of frame;
+publishing the untouched originals would undo that on purpose. Everything in `_work/` is
+reproducible via `_work/optimise.py`. Keep it backed up locally — it exists nowhere else.
+
+### Launch checklist
+
+Everything to flip is greppable: `grep -rn "TODO:LAUNCH\|TODO:" index.html robots.txt`
+
+1. Real phone number in 3 places (`TODO:REAL-DETAILS`)
+2. Form endpoint in, **and a test enquiry sent and confirmed received** (`TODO:FORM-ENDPOINT`)
+3. The three claims confirmed or cut (`TODO:VERIFY`)
+4. Delete the `noindex` meta tag (`TODO:LAUNCH`)
+5. Replace `robots.txt` with the allow-all version commented at the bottom of it
+6. Repoint canonical + `og:url` + `og:image` at the real domain (`TODO:LAUNCH`)
+7. Submit to Google Search Console, then set up the Google Business Profile
+
 ## Verified working
 
 - Renders correctly at 1440px and 390px
