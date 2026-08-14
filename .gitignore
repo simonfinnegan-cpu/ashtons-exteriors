@@ -1,0 +1,11 @@
+# _work/ stays local, deliberately. It holds the original phone photos, and this repo
+# is public. The shipped crops exclude things the originals show — the hero crop cuts
+# out an open garage and bins on a customer's property — so publishing the untouched
+# source would undo a decision made on purpose. It also holds a venv and ~40MB of
+# screenshots that a deploy repo has no use for.
+#
+# Everything in _work/ is reproducible: _work/optimise.py regenerates every image in
+# assets/img from the source photos. Keep the folder backed up locally.
+_work/
+
+.DS_Store

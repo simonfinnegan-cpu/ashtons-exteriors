@@ -1,0 +1,9 @@
+# TODO:LAUNCH — replace this whole file with the two commented lines below to go live.
+# Preview build: the phone number is a placeholder and the quote form has no endpoint,
+# so nothing here should be indexed yet. Belt and braces with the noindex meta tag.
+User-agent: *
+Disallow: /
+
+# At launch:
+# User-agent: *
+# Allow: /
